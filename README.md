@@ -33,4 +33,3 @@ En la contigua, el archivo se ubica en el primer hueco donde caben todos sus blo
 Un solo bucle avanza de a un segundo: cada 2 segundos crea un archivo de tamaño aleatorio, y desde los 30 segundos, cada 5, elimina un archivo y accede a una posición aleatoria de otro. Cada acceso muestra el bloque físico y cuántos accesos costó: 1 en la contigua, recorrer la cadena en la enlazada, y leer el índice más el dato en la indexada. La fragmentación externa se calcula como 1 − (mayor hueco libre / bloques libres).
 
 La simulación termina cuando un archivo no cabe, ya sea por falta de espacio o, en la contigua, por fragmentación externa. Al final se muestran la utilización del disco, los archivos creados y eliminados, la fragmentación externa y el promedio de accesos.
-a
